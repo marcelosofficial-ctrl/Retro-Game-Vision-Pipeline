@@ -1,5 +1,7 @@
 name: CI
 
+# The September 2026 run log expired. This comment starts a new public run of the same checks.
+
 on:
   push:
   pull_request:
